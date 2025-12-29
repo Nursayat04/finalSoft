@@ -1,0 +1,22 @@
+  version: '3.1'
+
+  services:
+    main-db:
+      image: 'postgres'
+      container_name: 'main-database-container'
+      environment:
+        - POSTGRES_USER=Final
+        - POSTGRES_PASSWORD=qwerty123
+        - POSTGRES_DB=final
+      ports:
+        - "2345:5432"
+
+    test-db:
+      image: 'postgres'
+      container_name: 'test-database-container'
+      environment:
+        - POSTGRES_USER=Final-test
+        - POSTGRES_PASSWORD=qwerty123
+        - POSTGRES_DB=final-test
+      ports:
+        - "2346:5432"

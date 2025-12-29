@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="soft.mangalib.services.UserServiceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-12-29T01:33:10" hostname="NURCA" time="0.128">
+  <properties/>
+  <testcase name="setRole_shouldReplaceUserRoles()" classname="soft.mangalib.services.UserServiceTest" time="0.111"/>
+  <testcase name="register_shouldThrowIfUsernameExists()" classname="soft.mangalib.services.UserServiceTest" time="0.005"/>
+  <testcase name="register_shouldCreateUserWithRoleUser()" classname="soft.mangalib.services.UserServiceTest" time="0.007"/>
+  <testcase name="changePassword_shouldReturnFalseIfOldPasswordWrong()" classname="soft.mangalib.services.UserServiceTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

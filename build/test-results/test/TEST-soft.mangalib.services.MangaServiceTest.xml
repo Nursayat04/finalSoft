@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="soft.mangalib.services.MangaServiceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-12-29T01:33:10" hostname="NURCA" time="0.175">
+  <properties/>
+  <testcase name="update_shouldUpdateFieldsAndGenres()" classname="soft.mangalib.services.MangaServiceTest" time="0.166"/>
+  <testcase name="create_shouldSaveMangaWithGenres()" classname="soft.mangalib.services.MangaServiceTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
